@@ -60,16 +60,7 @@ Look at the problem type
 			If dividing, flip the second fraction to multiply
 			Factor every numerator and denominator completely
 			Cancel common factors between top and bottom
-about quadrants
-	x (horizontal) axis represents real numbers
-	y (vertical) axis represents imaginary numbers
-	complex number written as a+bi
-	quadrant 1 : a+bi
-	quadrant 2 : -a+bi
-	quadrant 3 : -a-bi
-	quadrant 4 : a-bi
-	(not literally changing the sign; I mean thats how they look like)
-to solve sqrt4/3 minus sqrt3/4, you cannot multiply both sides. even in subtraction, it makes the answer larger by the multiplied amount.
+to solve $\Huge\sqrt{\frac{4}{3}}-\sqrt{\frac{3}{4}}$, you cannot multiply both sides. even in subtraction, it makes the answer larger by the multiplied amount.
 how to find if roots of equation are real, rational, equal, or not for any factors
 	Discriminant=bb-4ac
 	if Discriminant is over 0
@@ -85,9 +76,9 @@ xxx$\pm$xxx
 	aaa(symbol)bbb=(a (symbol) b) times (aa+bb (opposite symbol) ab)
 	(symbol) can only be plus or minus
 equal vs unequal roots literally means if they are different or not
-x-1=((sqrtx)-1)((sqrtx)+1)
+$\Huge x-1=(\sqrt{x}-1)(\sqrt{x}+1)$
 16<sup>1/3</sup> equal to 2 times 2<sup>1/3</sup>, because (2)<sup>1/3</sup> times (2<sup>3</sup>)<sup>1/3</sup>
-x sqrt y= sqrt(xxy)
+$\Huge x\sqrt{y}=\sqrt{xxy}$
 b-a=-(a-b)
 ab-a=a(b-1)
 1/x<sup>n</sup>=x<sup>-n</sup>
@@ -138,7 +129,7 @@ Don't use 0 before decimals
 don't rush by simplifying numbers
 minute squared is 3600 second squared
 when the lines intersect at a specific point, plug those points in
-x<sup>-0.5</sup>=1/rootx
+$\Huge x^{-0.5}=\frac{1}{\sqrt{x}}$
 you can find the points, put them on a table (press settings to create table), then put an equation to find variables
 to show repeating number in desmos, just spam it
 a factor has the same x intercept as the full equation (x-a=0)means(x=a)
@@ -148,18 +139,28 @@ remember that xy graphs are able to not start at 0
 undefined slope is x equals number (vertical line)
 when adding a number to a y=mx+b, make sure that y doesn't have a coefficient
 if chart looks exactly same (don't gaf about numbers), standard deviation is same.
+about quadrants
+	x (horizontal) axis represents real numbers
+	y (vertical) axis represents imaginary numbers
+	complex number written as a+bi
+	quadrant 1 : a+bi
+	quadrant 2 : -a+bi
+	quadrant 3 : -a-bi
+	quadrant 4 : a-bi
+	(not literally changing the sign; I mean thats how they look like)
 i
 	i=sqrt(-1)=iiiii
 	ii=-1
 	iii=-i
 	iiii=1
-quadratic equation   $\Huge x=\frac{-b\pm\sqrt{b^2 - 4ac}}{2a}$
+Quadratic equation   $\Huge x=\frac{-b\pm\sqrt{b^2 - 4ac}}{2a}$
+Quadratic equation can only go to 2 DEGREES.
 Primorial is 1,2,6,30,210,...
-quadratic formula is x=((-b+-√(bb-4ac))/2a). Quadratic equation can only go to 2 DEGREES.
-cross multiply means a/b=c/d is ad=bc
-√32 / 2 = √32 / √4 = √(32/4) = √8.
+cross multiply means $\Huge\frac{a}{b}=\frac{c}{d}$ is ad=bc
+$\Huge\frac{\sqrt{32}}{2}=\frac{\sqrt{32}}{\sqrt{4}}=\sqrt{\frac{32}{4}}=\sqrt8$
 inverse function means x and y is swapped
 when f(x)=xx, f(x+-3) means shifts left 3 or right 3 (+ means left, - means right)
-to find roots (x intercept) of polynomial, (factor of least degree number) divide (factor of most degree number). for For 2xxx-xx+4x-3, factors are +- (1, 3, 1/2, 3/2)
+to find roots (x intercept) of polynomial, do $\Huge\frac{\text{factor of least degree number}}{\text{factor of most degree number}}$
+	For $\Huge2x^3-x^2+4x-3$ factors are $\Huge\pm[1, 3, \frac{1}{2}, \frac{3}{2}]$
 how to write domain of f(x), where x cannot be 3/2 or -5/3? write it as (-infinity,-5/3)U(-5/3,3/2)U(3/2,infinity)
-2 $\times$ 3 $\times$ 5 $\times$ 7 $\times$ 11 $\times$ 13+1=30,031(not prime)(59 $\times$ 509)
+(2 $\times$ 3 $\times$ 5 $\times$ 7 $\times$ 11 $\times$ 13)+1=30,031(not prime)(59 $\times$ 509)

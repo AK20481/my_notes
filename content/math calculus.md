@@ -136,7 +136,7 @@ $\Huge\frac{da^b}{dx}=\frac{a^bdb}{dx}$
 # integration
 antiderivative
 	obviously it means opposite
-	antiderivative of a(x<sup>n</sup>) is a(x<sup>n+1</sup>)/(n+1) + c
+	antiderivative of $\Huge ax^n$ is $\Huge \frac{ax^{n+1}}{n+1}+c$
 		c is a constant
 		yes, this is different from differentiation. one answer vs infinite number of answers because of the constant.
 antidifferentiation is also called integration
