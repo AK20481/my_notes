@@ -2,9 +2,6 @@ make the smallest value 1 in a triangle equation
 split unknown triangle into 2 to calculate
 # shapes
 180(sides−2) = total degrees
-sometimes, you will see degrees written with minutes; i.e. next to ° there will be number with (shown below for easier seeing)
-# `'`
-	this is 1 out of 60. so 30 is equal to a decimal of dot 5
 why is a circle 2pi radians
 	it's literally radius to circumference formula
 	no really. you can find radians just from circumference formula
