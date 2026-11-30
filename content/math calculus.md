@@ -1,3 +1,4 @@
+https://math.colorado.edu/math2300/resources/calc1/lamar/Calculus_Cheat_Sheet_All.pdf
 there are 3 variables
 	time
 	velocity (distance over time, at an infinitesimally small point)
@@ -24,12 +25,12 @@ lets say the velocity is a constant times time
 	in which case, time times velocity divide 2
 	so, for v=2t, d=tt
 # limits
-$\Huge\lim_{x \to c}f(x)$
+$\Huge\displaystyle\lim_{x \to c}f(x)$
 that is the equation. "as x approaches c, what is y?"
 it only exists if one-sided-limits on both sides are the same
 	"what?" says the person seeing this
-	$\Huge\lim_{x \to c^-}f(x)$ is left sided. as x approaches c as x is a number smaller than c.
-	$\Huge\lim_{x \to c^+}f(x)$ is right sided. as x approaches c as x is a number larger than c.
+	$\Huge\displaystyle\lim_{x \to c^-}f(x)$ is left sided. as x approaches c as x is a number smaller than c.
+	$\Huge\displaystyle\lim_{x \to c^+}f(x)$ is right sided. as x approaches c as x is a number larger than c.
 	if x cannot be larger or smaller than c (like from an sqrt), then the main limit is invalid.
 it only exists if both sides are equal
 if a limit leads to 0 (because of a fraction) or approaches 0, you have to change it through known methods
@@ -60,9 +61,9 @@ continuity
 		point discontinuity or removable discontinuity when point not exist (looks like white circle in a line)
 		jump discontinuity if both sides are unequal (from one-sided-limits)(looks like teleport on graph)
 		infinite discontinuity or essential discontinuity if infinite (asmyptote)(looks like reaching but never touching on graph)
-$\Huge\lim_{x \to c}kf(x)=k\lim_{x \to c}f(x)$
-if    $\Huge\lim_{x \to c}f(x)=L_1$    and    $\Huge\lim_{x \to c}g(x)=L_2$    then    $\Huge\lim_{x \to c}[f(x)+g(x)]=l_1+l_2$
-if    $\Huge\lim_{x \to c}f(x)=L_1$    and    $\Huge\lim_{x \to c}g(x)=L_2$    then    $\Huge\lim_{x \to c}[f(x)\cdot g(x)]=l_1\cdot l_2$
+$\Huge\displaystyle\lim_{x \to c}kf(x)=k\lim_{x \to c}f(x)$
+if    $\Huge\displaystyle\lim_{x \to c}f(x)=L_1$    and    $\Huge\displaystyle\lim_{x \to c}g(x)=L_2$    then    $\Huge\displaystyle\lim_{x \to c}[f(x)+g(x)]=l_1+l_2$
+if    $\Huge\displaystyle\lim_{x \to c}f(x)=L_1$    and    $\Huge\displaystyle\lim_{x \to c}g(x)=L_2$    then    $\Huge\displaystyle\lim_{x \to c}[f(x)\cdot g(x)]=l_1\cdot l_2$
 # limits (trig)
 what if you want to find the limit of (sinx)<sup>3</sup>/x as x approaches infinity?
 	you know that the value of sine goes between -1 and 1 constantly
@@ -70,12 +71,12 @@ what if you want to find the limit of (sinx)<sup>3</sup>/x as x approaches infin
 	because what the main function is between is the same value, **the main function is that value**
 	that is the squeeze theorem.
 now, there are common limits of trigfunctions
-$\Huge\lim_{x \to 0}\frac{\sin x}{x}=1$ because the value of sinx becomes very similar to x as x approaches zero
-$\Huge\lim_{x \to 0}\cos x=1$
-$\Huge\lim_{x \to 0}\sin x=0$
-$\Huge\lim_{x \to 0}\frac{\sin x}{\cos x}=0$ (that just means tan)
-$\Huge\lim_{x \to 0}\frac{\cos x-1}{x}=0$
-$\Huge\lim_{x \to 0}\frac{a \sin bx}{c \tan dx}=\frac{ab}{cd}$
+$\Huge\displaystyle\lim_{x \to 0}\frac{\sin x}{x}=1$ because the value of sinx becomes very similar to x as x approaches zero
+$\Huge\displaystyle\lim_{x \to 0}\cos x=1$
+$\Huge\displaystyle\lim_{x \to 0}\sin x=0$
+$\Huge\displaystyle\lim_{x \to 0}\frac{\sin x}{\cos x}=0$ (that just means tan)
+$\Huge\displaystyle\lim_{x \to 0}\frac{\cos x-1}{x}=0$
+$\Huge\displaystyle\lim_{x \to 0}\frac{a \sin bx}{c \tan dx}=\frac{ab}{cd}$
 # slope of a tangent line
 a secant line intersects the curve in 2 points
 	lets say it has 2 points : P and Q. In that order, from lower x to higher x, on an increasing curve, so you know where they are.
@@ -90,7 +91,7 @@ a secant line intersects the curve in 2 points
 		no shit? that's easy to see on the graph
 		yes, but that is a method to calculate the derivative, that doesn't involve super small scales, as you will find as you use it
 	the derivative of a function can be expressed as
-		$\Huge f'(x)$    $\Huge y'$    $\Huge f^{(n)}(x)$    $\Huge\dot{x}$    $\Huge\frac{dy}{dx}$        $\Huge\lim_{h \to 0}\frac{f(x+h)-f(x)}{h}$
+		$\Huge f'(x)$    $\Huge y'$    $\Huge f^{(n)}(x)$    $\Huge\dot{x}$    $\Huge\frac{dy}{dx}$        $\Huge\displaystyle\lim_{h \to 0}\frac{f(x+h)-f(x)}{h}$
 		and $\Huge\frac{dy}{dx}$ is not read as a fraction, by the way. it's read as "d y, d x."
 			by the way, you will keep seeing it. what d just means is delta (or difference if you forgot)
 	the second derivative of a function can be expressed as
@@ -106,6 +107,8 @@ now that you know how to get it, here are some shortcuts
 	the derivative of a constant (y equals number) is always zero
 	the derivative of a linear line is the slope of that line i.e. derivative of y=kx is k
 	the derivative of y=x<sup>n</sup> is n(x<sup>n-1</sup>)
+		this only applies to certain functions
+		only x without a power of x, and chain rule first if parentheses or multiple exponents or something
 	to find the derivative of a polynomial (multi-term equation), find the derivative of each term in the polynomial
 		remember, the constant in that polynomial becomes zero
 	if you see an expression in parentheses, raised to a power, once again, more shit
@@ -113,23 +116,23 @@ now that you know how to get it, here are some shortcuts
 		yeah, I have no idea how the fuck that even exists
 by the way, "differentiate" means "finding the derivative"
 when they ask "find the equation of a function that has this point and this slope", you integrate the slope, not the tangent line
-# derivative (trig)
-if f(x)=sinx then f(x+h)=sin(x+h)
-if f(x)=cosx then f(x+h)=cos(x+h)
-this is because you just need to replace x with x+h, no matter the function
-	yeah, I am cooked. here are these formulas to memorize instead
-	$\Huge \frac{d\sin x}{dx}=\cos x$
-	$\Huge \frac{-d\sin x}{dx}=-\cos x$
-	$\Huge \frac{d\cos x}{dx}=-\sin x$
-	$\Huge \frac{-d\cos x}{dx}=\sin x$
-	yeah, the trigfunction was substituted for y, also known as the output
-	so, to remember
-		$\Huge\lim_{h \to 0}\frac{f(x+h)-f(x)}{h}$
-		the slope of the function is the height of the derivative
-	so, the way to solve it is to just remember a bunch of stuff and long time.
-	specifically
-		sinA(symbol)B=sinAcosB(symbol)cosAsinB
-		cosA(symbol)B=cosAcosB(opposite symbol)cosAsinB
+the derivative can be expressed as $\Huge\frac{d(function)}{dx}$
+when plugging into the x+h equation, you can just replace x with x+h
+	so, f(x+h) is sin(x+h) or cos(x+h) or ln(x+h). you get the point.
+# derivative (memorization)
+$\Huge \frac{d\sin x}{dx}=\cos x$
+$\Huge \frac{-d\sin x}{dx}=-\cos x$
+$\Huge \frac{d\cos x}{dx}=-\sin x$
+$\Huge \frac{-d\cos x}{dx}=\sin x$
+$\Huge\frac{d \ln a}{dx}=\frac{da}{adx}$
+$\Huge\frac{de^x}{dx}=e^x$
+$\Huge\frac{d \ln x}{dx}=\frac{1}{x}$
+$\Huge\frac{de^b}{dx}=\frac{e^bdb}{dx}$
+$\Huge\frac{d\log_ax}{dx}=\frac{1}{x \ln a}$
+$\Huge\frac{d\log_ab}{dx}=\frac{db}{b (\ln a)dx}$
+$\Huge\frac{da^x}{dx}=\frac{a^x}{\ln a}$
+$\Huge\frac{da^b}{dx}=\frac{a^bdb}{dx}$
+
 # integration
 antiderivative
 	obviously it means opposite

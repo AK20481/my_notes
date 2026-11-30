@@ -2,7 +2,7 @@
 log negative is undefined. if a solution leads to something like this, it is extraneous
 log zx ~ log xz is y=x and yx=1 (on desmos)
 when $\Huge\log _ab = c$ then $\Huge a^c = b$
-$\Huge\log_{27}{1/3}=\frac{\log(1/3)}{\log(27)}$ and $\Huge27^x=3$
+$\Huge\log_{27}{1/3}=\frac{\log(1/3)}{\log(27)}$ and $\Huge27^x=\frac{1}{3}$
 if question asks **continuous** compounding, do not do log/log or whatever, do deposit times e<sup>(rate times time)</sup> = final amount.
 for continous compounding, there is rule of 69.31485 divide interest rate (percent to decimal times 100) equals amount of time **to double**
 if they ask compounded monthly, you divide the percent by 12, add 1, exponent that times 12 and whatever years they are asking
@@ -19,6 +19,11 @@ The number of columns of the 1st matrix must equal the number of rows of the 2nd
 General rule for that is m $\times$ n x n $\times$ p = m $\times$ p
 If you look at matrices as rectangles, the second matrice has to have the same height as the first matrices length.
 <span style="font-size: 40px;">(you have to visualize it to make sense)</span>
+# sigma
+$\Huge\displaystyle\sum_{i=m}^{n} x_i$
+start at m
+end at n
+plug all the numbers from m to n into x, and then add them all. that is what sigma does.
 # other
 changing a function
 	f(x-c) leads to x+c on the graph
@@ -56,8 +61,8 @@ Look at the problem type
 			Factor every numerator and denominator completely
 			Cancel common factors between top and bottom
 about quadrants
-	x (vertical) axis represents real numbers
-	y (horizontal) axis represents imaginary numbers
+	x (horizontal) axis represents real numbers
+	y (vertical) axis represents imaginary numbers
 	complex number written as a+bi
 	quadrant 1 : a+bi
 	quadrant 2 : -a+bi
@@ -84,6 +89,7 @@ x-1=((sqrtx)-1)((sqrtx)+1)
 16<sup>1/3</sup> equal to 2 times 2<sup>1/3</sup>, because (2)<sup>1/3</sup> times (2<sup>3</sup>)<sup>1/3</sup>
 x sqrt y= sqrt(xxy)
 b-a=-(a-b)
+ab-a=a(b-1)
 1/x<sup>n</sup>=x<sup>-n</sup>
 	so, 4/x=4x<sup>-1</sup>
 xxxx-81=(xx-9)(xx+9)=(x+3)(x-3)(xx+9)
@@ -154,5 +160,6 @@ cross multiply means a/b=c/d is ad=bc
 √32 / 2 = √32 / √4 = √(32/4) = √8.
 inverse function means x and y is swapped
 when f(x)=xx, f(x+-3) means shifts left 3 or right 3 (+ means left, - means right)
-to find roots (y intercept) of polynomial, (factor of least degree number) divide (factor of most degree number). for For 2xxx-xx+4x-3, factors are +- (1, 3, 1/2, 3/2)
+to find roots (x intercept) of polynomial, (factor of least degree number) divide (factor of most degree number). for For 2xxx-xx+4x-3, factors are +- (1, 3, 1/2, 3/2)
 how to write domain of f(x), where x cannot be 3/2 or -5/3? write it as (-infinity,-5/3)U(-5/3,3/2)U(3/2,infinity)
+2 $\times$ 3 $\times$ 5 $\times$ 7 $\times$ 11 $\times$ 13+1=30,031(not prime)(59 $\times$ 509)

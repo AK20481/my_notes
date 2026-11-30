@@ -1,9 +1,5 @@
 make the smallest value 1 in a triangle equation
 split unknown triangle into 2 to calculate
-how to do pascal triangle without drawing it out?
-	row#/positioninrow(row#-positioninrow)
-	To generate any row $n$ from scratch without drawing previous rows, start with $1$, then multiply by $\frac{n - k + 1}{k}$ for each step
-	$\text{Term}_k = \text{Term}_{k-1} \times \frac{n - k + 1}{k}$
 # shapes
 180(sides−2) = total degrees
 sometimes, you will see degrees written with minutes; i.e. next to ° there will be number with (shown below for easier seeing)
@@ -168,20 +164,22 @@ negative angle formulas
 	tan(-A)=-tanA
 sum and difference identitites
 	sinA(symbol)B=sinAcosB(symbol)cosAsinB
-	cosA(symbol)B=cosAcosB(opposite symbol)cosAsinB
+	cosA(symbol)B=cosAcosB(opposite symbol)sinAsinB
 	tanA(symbol)B=(tanA(symbol)tanB) divide 1(oppositesymbol)tanAtanB
 	here, A and B are just 2 random angles in the circle
 	(yes, the 1 is needed here. you just don't see it because of the way you write it. symbol and opposite symbol are add and subtract symbols)
 double angle formulas
 	sin2A=2sinAcosA
 	tan2A=2tanA/(1-tan<sup>2</sup>A)
-$\Huge(cos2A)equals(cos^2A-sin^2A)equals(1-2sin^2A)equals(2cos^2A-1)$
+$\Huge(cos2A)\text{equals}(cos^2A-sin^2A)\text{equals}(1-2sin^2A)\text{equals}(2cos^2A-1)$
 power reducing formulas
 	sin<sup>2</sup>A=(1-cos2A)/2
 	cos<sup>2</sup>A=(1+cos2A)/2
 	tan<sup>2</sup>A=(1-cos2A)/(1+cos2A)
 half angle formulas
-$\Huge sin\frac{1}{2}x=\pm\sqrt\frac{1-cos(x)}{2}$    $\Huge cos\frac{1}{2}x=\pm\sqrt\frac{1+cos(x)}{2}$    $\Huge tan\frac{1}{2}x=\pm\sqrt\frac{1-cos(x)}{1+cos(x)}$
+	$\Huge sin\frac{1}{2}x=\pm\sqrt\frac{1-cos(x)}{2}$
+	$\Huge cos\frac{1}{2}x=\pm\sqrt\frac{1+cos(x)}{2}$
+	$\Huge tan\frac{1}{2}x=\pm\sqrt\frac{1-cos(x)}{1+cos(x)}$
 yeah, I know you want to kill yourself after seeing all this. don't worry, you are not alone.
 how the fuck am I supposed to memorize all that?
 	for sin squared plus cos squared equals one
@@ -216,8 +214,8 @@ $\Huge aa=bb+cc-bc2cosA$
 angle and triangle names
 	acute angle is between 0 and 90
 	obtuse angle is between 90 and 180
-	acute triangle has no sides over 90
-	obtuse triangle has one side over 90
+	acute triangle has no angles over 90
+	obtuse triangle has one angle over 90
 lets say they say that an angle is acute while only giving you SSA. four situations are possible.
 	a smaller than height : no triangle
 	a equal to height : one right triangle
@@ -232,7 +230,7 @@ if angle is obtuse while SSA
 	so, they give a problem that says "find the resultant or magnitude of these 2 forces, considering these 2 forces at this angle"
 	so, this angle is actually of a rhombus. you just have to find the diagonal of the rhombus from the angle. the forces are the sides of the rhombus
 	resultant is the line itself, magnitude is the measurement of that line.
-# parametric
+# polar coordinates
 polar coordinates
 	measured in $(r, \theta)$ instead of $(x, y)$.
 	r is the distance (hypotenuse), theta is the angle
@@ -247,3 +245,48 @@ now, r can be negative.
 	it shouldn't be, but it sometimes is asked.
 	in that case, just find the angle, and graph by flipping it backwards (by how it looks). don't rewrite the angle.
 	so, either r negative or theta goes far enough to get to a point
+# trigfunction transformations
+$\Huge A\sin[B(x-C)]+D$
+Stretch it vertically A units
+Stretch it horizontally 1/|B| units (yes, it's exactly that) (remember, default is 2pi)
+vertical translation up D units
+horizontal translation right C units
+# pascal triangle
+in this triangle, every number is the sum of the 2 numbers above it (no number means zero)
+```
+Row 0          1          because the second number is 0
+Row 1         1 1         because the second number is 1
+Row 2        1 2 1        because the second number is 2
+Row 3       1 3 3 1       because the second number is 3
+Row 4      1 4 6 4 1      because the second number is 4
+Row 5    1 5 10 10 5 1    because the second number is 5
+```
+this is used to calculate $\Huge(x+y)^n$
+for example
+	$\Huge(x-2)^3$
+	get row 3, because the exponent is 3
+	it is 1331
+	then do this
+	$\Huge1(x)^3(-2)^0$
+	$\Huge3(x)^2(-2)^1$
+	$\Huge3(x)^1(-2)^2$
+	$\Huge1(x)^0(-2)^3$
+	add them all together, and you get the result of the original equation
+	so, notice the order. the first exponent keeps decreasing from 3 to 0, the second exponent keeps increasing from 0 to 3
+need to get a specific number on the pascal triangle quickly?
+	$\Huge _nC_k=\frac{n!}{(n-k)!k!}$
+	n is the row number
+	k is the position in the row
+		**here, k=0 is the first number in the row**
+	the result is the specific number in that row
+	if you don't know, exclamation point means factorial, which means the number times number-1 times number-2 times number-3 until it reaches 1.
+$\Huge \text{Value of } k\text{-th term of } (a+b)^n = \frac{n!}{(k-1)!(n-k+1)!} a^{n-k+1} b^{k-1}$
+		**here, k=1 is the first number in the row**
+	so, whats the fourth term of $\Huge(x-2)^3$ ?
+	just plug them in. replace
+		k with 4
+		a with x
+		b with -2
+		n with 3
+	you get the point
+so, to get the result of $\Huge(a+b)^n$ just get every one of those (there are n+1 of those) and add them all up
