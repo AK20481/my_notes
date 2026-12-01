@@ -71,7 +71,7 @@ remember
 		also means that
 			tan is sin divide cos
 			cot is cos divide sin
-	$\Huge cos^2(angle) + sin^2(angle) = 1$, just like $\Huge x^2 + y^2 = 1$ for the equation of a circle
+	$\Huge cos^2(angle) + sin^2(angle) = 1$ just like $\Huge x^2 + y^2 = 1$ for the equation of a circle
 reference angle
 	always between 0 and 90, or 0 and pi/2 radians
 	always positive
@@ -166,9 +166,9 @@ sum and difference identitites
 	here, A and B are just 2 random angles in the circle
 	(yes, the 1 is needed here. you just don't see it because of the way you write it. symbol and opposite symbol are add and subtract symbols)
 double angle formulas
-	sin2A=2sinAcosA
-	tan2A=2tanA/(1-tan<sup>2</sup>A)
-$\Huge(\cos2A)=(\cos^2A-\sin^2A)=(1-2\sin^2A)=(2\cos^2A-1)$
+	$\Huge\sin2A=2\sin A\cos A$
+	$\Huge\tan2A=\frac{2\tan A}{1-\tan^2A}$
+	$\Huge(\cos2A)=(\cos^2A-\sin^2A)=(1-2\sin^2A)=(2\cos^2A-1)$
 power reducing formulas
 	$\Huge\sin^2A=\frac{1-\cos2A}{2}$
 	$\Huge\cos^2A=\frac{1+\cos2A}{2}$
